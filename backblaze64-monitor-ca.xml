@@ -15,6 +15,6 @@ Auto-refreshing, collapsible to a one-line summary, with color-coded progress ba
 Requires a running Backblaze64 or Backblaze-Personal container reachable from the server, and an API key generated from its own Web UI (API tab).
   </Description>
   <License>GPLv3</License>
-  <Screenshot>https://forumassets.unraid.net/monthly_2026_08/expanded.jpg.14bf0bfb4b724207c66c818c89d6c81a.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/rogleete/backblaze64-unraid-dash-monitor/main/images/backblaze64-monitor-ca-screenshot.jpg</Screenshot>
   <Category>Tools:Utilities</Category>
 </Plugin>
